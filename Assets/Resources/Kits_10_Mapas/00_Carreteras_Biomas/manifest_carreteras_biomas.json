@@ -1,0 +1,197 @@
+{
+  "count": 24,
+  "roads": [
+    {
+      "index": 1,
+      "name": "Road_01_Cemento_Recta_21m",
+      "physics_collider_name": "Road_CEMENTO",
+      "biome_style": "cemento",
+      "variant": "recta",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_01_Cemento_Recta_21m"
+    },
+    {
+      "index": 2,
+      "name": "Road_02_Cemento_Curva_Peralte",
+      "physics_collider_name": "Road_CEMENTO",
+      "biome_style": "cemento",
+      "variant": "curva",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_02_Cemento_Curva_Peralte"
+    },
+    {
+      "index": 3,
+      "name": "Road_03_Cemento_Parrilla_Meta",
+      "physics_collider_name": "Road_CEMENTO",
+      "biome_style": "cemento",
+      "variant": "especial",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_03_Cemento_Parrilla_Meta"
+    },
+    {
+      "index": 4,
+      "name": "Road_04_Tierra_Recta_21m",
+      "physics_collider_name": "Road_TIERRA",
+      "biome_style": "tierra",
+      "variant": "recta",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_04_Tierra_Recta_21m"
+    },
+    {
+      "index": 5,
+      "name": "Road_05_Tierra_Curva_Peralte",
+      "physics_collider_name": "Road_TIERRA",
+      "biome_style": "tierra",
+      "variant": "curva",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_05_Tierra_Curva_Peralte"
+    },
+    {
+      "index": 6,
+      "name": "Road_06_Tierra_Puente_Troncos",
+      "physics_collider_name": "Road_TIERRA",
+      "biome_style": "tierra",
+      "variant": "especial",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_06_Tierra_Puente_Troncos"
+    },
+    {
+      "index": 7,
+      "name": "Road_07_Arena_Recta_21m",
+      "physics_collider_name": "Road_ARENA",
+      "biome_style": "arena",
+      "variant": "recta",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_07_Arena_Recta_21m"
+    },
+    {
+      "index": 8,
+      "name": "Road_08_Arena_Curva_Duna",
+      "physics_collider_name": "Road_ARENA",
+      "biome_style": "arena",
+      "variant": "curva",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_08_Arena_Curva_Duna"
+    },
+    {
+      "index": 9,
+      "name": "Road_09_Arena_Pasarela_Playa",
+      "physics_collider_name": "Road_ARENA",
+      "biome_style": "arena",
+      "variant": "especial",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_09_Arena_Pasarela_Playa"
+    },
+    {
+      "index": 10,
+      "name": "Road_10_Nieve_Recta_21m",
+      "physics_collider_name": "Road_NIEVE",
+      "biome_style": "nieve",
+      "variant": "recta",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_10_Nieve_Recta_21m"
+    },
+    {
+      "index": 11,
+      "name": "Road_11_Nieve_Curva_Glaciar",
+      "physics_collider_name": "Road_NIEVE",
+      "biome_style": "nieve",
+      "variant": "curva",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_11_Nieve_Curva_Glaciar"
+    },
+    {
+      "index": 12,
+      "name": "Road_12_Nieve_Puente_Hielo",
+      "physics_collider_name": "Road_NIEVE",
+      "biome_style": "nieve",
+      "variant": "especial",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_12_Nieve_Puente_Hielo"
+    },
+    {
+      "index": 13,
+      "name": "Road_13_Adoquin_Recta_21m",
+      "physics_collider_name": "Road_ADOQUIN",
+      "biome_style": "adoquin",
+      "variant": "recta",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_13_Adoquin_Recta_21m"
+    },
+    {
+      "index": 14,
+      "name": "Road_14_Adoquin_Curva_Plaza",
+      "physics_collider_name": "Road_ADOQUIN",
+      "biome_style": "adoquin",
+      "variant": "curva",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_14_Adoquin_Curva_Plaza"
+    },
+    {
+      "index": 15,
+      "name": "Road_15_Adoquin_Viaducto_Arcos",
+      "physics_collider_name": "Road_ADOQUIN",
+      "biome_style": "adoquin",
+      "variant": "especial",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_15_Adoquin_Viaducto_Arcos"
+    },
+    {
+      "index": 16,
+      "name": "Road_16_Madera_Recta_Muelle",
+      "physics_collider_name": "Road_MADERA",
+      "biome_style": "madera",
+      "variant": "recta",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_16_Madera_Recta_Muelle"
+    },
+    {
+      "index": 17,
+      "name": "Road_17_Madera_Curva_Palafito",
+      "physics_collider_name": "Road_MADERA",
+      "biome_style": "madera",
+      "variant": "curva",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_17_Madera_Curva_Palafito"
+    },
+    {
+      "index": 18,
+      "name": "Road_18_Madera_Puente_Colgante",
+      "physics_collider_name": "Road_MADERA",
+      "biome_style": "madera",
+      "variant": "especial",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_18_Madera_Puente_Colgante"
+    },
+    {
+      "index": 19,
+      "name": "Road_19_Basalto_Recta_21m",
+      "physics_collider_name": "Road_BASALTO",
+      "biome_style": "basalto",
+      "variant": "recta",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_19_Basalto_Recta_21m"
+    },
+    {
+      "index": 20,
+      "name": "Road_20_Basalto_Curva_Volcan",
+      "physics_collider_name": "Road_BASALTO",
+      "biome_style": "basalto",
+      "variant": "curva",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_20_Basalto_Curva_Volcan"
+    },
+    {
+      "index": 21,
+      "name": "Road_21_Basalto_Puente_Lava",
+      "physics_collider_name": "Road_BASALTO",
+      "biome_style": "basalto",
+      "variant": "especial",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_21_Basalto_Puente_Lava"
+    },
+    {
+      "index": 22,
+      "name": "Road_22_Halita_Recta_21m",
+      "physics_collider_name": "Road_HALITA",
+      "biome_style": "halita",
+      "variant": "recta",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_22_Halita_Recta_21m"
+    },
+    {
+      "index": 23,
+      "name": "Road_23_Halita_Curva_Mina",
+      "physics_collider_name": "Road_HALITA",
+      "biome_style": "halita",
+      "variant": "curva",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_23_Halita_Curva_Mina"
+    },
+    {
+      "index": 24,
+      "name": "Road_24_Halita_Vado_Salmuera",
+      "physics_collider_name": "Road_RiverBed",
+      "biome_style": "halita",
+      "variant": "especial",
+      "resource_path": "Kits_10_Mapas/00_Carreteras_Biomas/Road_24_Halita_Vado_Salmuera"
+    }
+  ]
+}

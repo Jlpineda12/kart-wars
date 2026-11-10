@@ -1,0 +1,284 @@
+{
+ "M_TRC_FloorWarm": {
+  "color": [
+   0.36,
+   0.21,
+   0.13
+  ]
+ },
+ "M_Kart_Toon_Outline": {
+  "color": [
+   0.04,
+   0.02,
+   0.015
+  ],
+  "glow": 1.0,
+  "ink": true
+ },
+ "M_TRC_FloorSunStrip": {
+  "color": [
+   0.94,
+   0.56,
+   0.22
+  ]
+ },
+ "M_TRC_FloorSeam": {
+  "color": [
+   0.1,
+   0.05,
+   0.03
+  ]
+ },
+ "M_TRC_WallBrick_Nodes": {
+  "brick": true,
+  "color": [
+   1.0,
+   0.94,
+   0.88
+  ],
+  "texture": "T_TRC_Brick"
+ },
+ "M_TRC_WallConcrete": {
+  "color": [
+   0.42,
+   0.28,
+   0.18
+  ]
+ },
+ "M_TRC_BrickDark": {
+  "color": [
+   0.34,
+   0.13,
+   0.07
+  ]
+ },
+ "M_TRC_BrickLight": {
+  "color": [
+   0.66,
+   0.29,
+   0.15
+  ]
+ },
+ "M_TRC_Ceiling": {
+  "color": [
+   0.22,
+   0.14,
+   0.09
+  ]
+ },
+ "M_TRC_SteelDark": {
+  "color": [
+   0.18,
+   0.17,
+   0.19
+  ]
+ },
+ "M_TRC_SteelMid": {
+  "color": [
+   0.38,
+   0.34,
+   0.33
+  ]
+ },
+ "M_TRC_SunsetSky": {
+  "color": [
+   1.0,
+   0.7,
+   0.3
+  ],
+  "glow": 1.5
+ },
+ "M_TRC_Shutter": {
+  "color": [
+   0.48,
+   0.36,
+   0.26
+  ]
+ },
+ "M_TRC_SunsetDoorTex": {
+  "color": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "glow": 1.35,
+  "texture": "sunset_doorway"
+ },
+ "M_TRC_SunsetHorizon": {
+  "color": [
+   0.94,
+   0.48,
+   0.18
+  ],
+  "glow": 1.15
+ },
+ "M_TRC_SteelWarm": {
+  "color": [
+   0.52,
+   0.4,
+   0.3
+  ]
+ },
+ "M_TRC_SpotWarm": {
+  "color": [
+   1.0,
+   0.84,
+   0.42
+  ],
+  "glow": 2.8
+ },
+ "M_TRC_ScoreScreen": {
+  "color": [
+   0.09,
+   0.09,
+   0.1
+  ]
+ },
+ "M_TRC_NeonYellow": {
+  "color": [
+   1.0,
+   0.8,
+   0.16
+  ],
+  "glow": 2.6
+ },
+ "M_TRC_NeonGreen": {
+  "color": [
+   0.45,
+   0.95,
+   0.52
+  ],
+  "glow": 2.2
+ },
+ "M_TRC_NeonRed": {
+  "color": [
+   1.0,
+   0.24,
+   0.18
+  ],
+  "glow": 2.5
+ },
+ "M_TRC_NeonColombiaTex": {
+  "color": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "glow": 1.45,
+  "texture": "neon_colombia_left"
+ },
+ "M_TRC_MuralKartTex": {
+  "brick": true,
+  "color": [
+   1.0,
+   0.96,
+   0.9
+  ],
+  "texture": "T_TRC_Brick"
+ },
+ "M_TRC_ColaRed": {
+  "color": [
+   0.74,
+   0.13,
+   0.1
+  ]
+ },
+ "M_TRC_ColaPanelTex": {
+  "color": [
+   1.0,
+   0.96,
+   0.9
+  ],
+  "texture": "cocacola_crate_panel"
+ },
+ "M_TRC_BottleGlass": {
+  "color": [
+   0.28,
+   0.13,
+   0.07
+  ]
+ },
+ "M_TRC_BottleCap": {
+  "color": [
+   0.94,
+   0.86,
+   0.74
+  ]
+ },
+ "M_TRC_WoodCrate": {
+  "color": [
+   0.58,
+   0.34,
+   0.15
+  ]
+ },
+ "M_TRC_TireRubber": {
+  "color": [
+   0.16,
+   0.14,
+   0.13
+  ]
+ },
+ "M_TRC_ToolRed": {
+  "color": [
+   0.78,
+   0.18,
+   0.12
+  ]
+ },
+ "M_TRC_NeonRightTex": {
+  "color": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "glow": 1.45,
+  "texture": "neon_right"
+ },
+ "M_TRC_FlagColombiaTex": {
+  "brick": true,
+  "color": [
+   1.0,
+   0.96,
+   0.9
+  ],
+  "texture": "T_TRC_Brick"
+ },
+ "M_TRC_MuralWingedTex": {
+  "brick": true,
+  "color": [
+   1.0,
+   0.96,
+   0.9
+  ],
+  "texture": "T_TRC_Brick"
+ },
+ "M_TRC_ColYellow": {
+  "color": [
+   0.98,
+   0.74,
+   0.12
+  ]
+ },
+ "M_TRC_ColRed": {
+  "color": [
+   0.86,
+   0.16,
+   0.13
+  ]
+ },
+ "M_TRC_WoodWarm": {
+  "color": [
+   0.48,
+   0.25,
+   0.11
+  ]
+ },
+ "M_TRC_TrophyGold": {
+  "color": [
+   0.98,
+   0.72,
+   0.18
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: KW_Water
+  m_Shader: {fileID: 4800000, guid: d9858a9c4b4d64563a5e10bb6b646e91, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MaskTex:
+        m_Texture: {fileID: 2800000, guid: 2ff172d9acacc4f63b176cf6eaf6e7e7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalTex:
+        m_Texture: {fileID: 2800000, guid: c44d970fe67c549129778710164fb376, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CausticTile: 0.11
+    - _Caustics: 1.1
+    - _Clarity: 3.6
+    - _DepthDeep: 8
+    - _DepthMid: 2.2
+    - _FoamTile: 0.13
+    - _FoamWidth: 0.75
+    - _Glints: 1
+    - _Refract: 0.035
+    - _Ripple: 0.5
+    - _Tile: 0.055
+    m_Colors:
+    - _Deep: {r: 0.02, g: 0.26999995, b: 0.35999998, a: 1}
+    - _Flow: {r: 0.012, g: 0.007, b: 0, a: 0}
+    - _FoamColor: {r: 1, g: 0.97999996, b: 0.93, a: 1}
+    - _Horizon: {r: 0.62, g: 0.8399999, b: 0.95, a: 1}
+    - _Mid: {r: 0.049999982, g: 0.62, b: 0.54999995, a: 1}
+    - _ShadowTint: {r: 0.41999996, g: 0.5, b: 0.62, a: 1}
+    - _Shallow: {r: 0.45, g: 0.95, b: 0.8399999, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

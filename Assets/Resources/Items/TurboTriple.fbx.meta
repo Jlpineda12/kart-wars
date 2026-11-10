@@ -1,0 +1,856 @@
+fileFormatVersion: 2
+guid: 2c020ab1390c742839f5013581f3556c
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Banana
+    second: {fileID: 2100000, guid: ffdd900f0ec454d0da50e0119095ccfc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_BananaInner
+    second: {fileID: 2100000, guid: 87baf28d36064493785c21f874efe64b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_BananaTip
+    second: {fileID: 2100000, guid: 308afcdad4c1d4ff8b879b265a46ef55, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Bark
+    second: {fileID: 2100000, guid: 1988dde427d5c437587b3dfef7a0e6a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Beak
+    second: {fileID: 2100000, guid: f6dbb74b8290a4c938bcb70c88e9a7f9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_BeakDark
+    second: {fileID: 2100000, guid: 5e5f27031d5074f6dbde695af4b0686c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Bolt
+    second: {fileID: 2100000, guid: cdaaa3a71bb744976a63224312723b05, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_BoltEdge
+    second: {fileID: 2100000, guid: 7e796fd7ce5014d3c91cf1f9db62ef22, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_BombBlack
+    second: {fileID: 2100000, guid: caf3ddcf244c1454a88b0ae7bbbe3e29, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_BulletBody
+    second: {fileID: 2100000, guid: 67fa46e15aa3243209e77b40d2609581, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CabinOrange
+    second: {fileID: 2100000, guid: b96b8f6e9ca2f480695fff8dd5234951, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CannonBlack
+    second: {fileID: 2100000, guid: 9f0d07e8b5d3147aa9b14603e79615bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CarriageWood
+    second: {fileID: 2100000, guid: 896492d910bd44958a2dcc8cca5c5124, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ChivaBlue
+    second: {fileID: 2100000, guid: bac6a3cd0d7f745a092ececaccee6869, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ChivaGreen
+    second: {fileID: 2100000, guid: e5feed9a16d414d72a928f7c23946314, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ChivaRed
+    second: {fileID: 2100000, guid: a1ed6f368ba2642c89ed936ea545a4ea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ChivaYellow
+    second: {fileID: 2100000, guid: 9d302d8476e1546f78d7bf13fe57300a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Chrome
+    second: {fileID: 2100000, guid: 7b0b0cd83f9d04be4b7e674528fb99b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CliffDark
+    second: {fileID: 2100000, guid: 4287bcbf6a08e49eb87c965918b007da, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CliffMoss
+    second: {fileID: 2100000, guid: 3c8b907217ee24fc485152944f78389c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CliffRock
+    second: {fileID: 2100000, guid: 006a01f64fa25421fabd1f519b3d017e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Coal
+    second: {fileID: 2100000, guid: 71e6de9897f8449faa9c972a37a795bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CoalOrange
+    second: {fileID: 2100000, guid: 5ae859aed10904803bc3800d7daf660e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Coconut
+    second: {fileID: 2100000, guid: bb34b42aefbcc40579a4dc4828931adf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CondorBlack
+    second: {fileID: 2100000, guid: ec0462dcd810d4cb495528afe25565c8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CondorHead
+    second: {fileID: 2100000, guid: 3caef0364520d4d968bfee9e964b9e0e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CondorWhite
+    second: {fileID: 2100000, guid: 5ec8614cfd749478bbb90fd72f9d4899, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CoralOrange
+    second: {fileID: 2100000, guid: ec8460769857d4c9bab7d76017d47531, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CoralPink
+    second: {fileID: 2100000, guid: 0affa3be96b7c42028d65972a3aeb5e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CoralViolet
+    second: {fileID: 2100000, guid: 3bbd874be4f704a6ba6515104acec442, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CoralYellow
+    second: {fileID: 2100000, guid: 51176063b92214f28b7ba1f5ede7fb30, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Cream
+    second: {fileID: 2100000, guid: 5ef3a3a84baa446ec909a2e81d659ce5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Crystal
+    second: {fileID: 2100000, guid: 5ef09cf41f96a4f7aa02161d6d1f5e71, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_CrystalDeep
+    second: {fileID: 2100000, guid: 0fd34ae469fe7465daf0b0914d596a4f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_DolphinBelly
+    second: {fileID: 2100000, guid: 4be63e8d7a1e04b4db9a6181beeaf0f7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_DolphinPink
+    second: {fileID: 2100000, guid: 3a2700a1da83947fea45c192cb3da71e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_DroneDark
+    second: {fileID: 2100000, guid: e62e50b4565854c2a94f98e2c832dd0a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_DroneRed
+    second: {fileID: 2100000, guid: a9d53f51246d24d95af77158dfcf83ec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_DrumBlue
+    second: {fileID: 2100000, guid: 3d4ad33752bdb4a5b89fc1524d08d514, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_DrumRed
+    second: {fileID: 2100000, guid: 717a004a151d34471b3e425f3463b69d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_DrumSkin
+    second: {fileID: 2100000, guid: b55ad5719cb9548e4b762abfe4572bc4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_DrumYellow
+    second: {fileID: 2100000, guid: e650d486e745749cd8bbec603d30ddb4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Emerald
+    second: {fileID: 2100000, guid: 8511c4ef114104488ab43c8a4c062ebd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Eye
+    second: {fileID: 2100000, guid: 7b81fbeccc5f74220bfaa3f62734771a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_FishBlue
+    second: {fileID: 2100000, guid: 369f022e87d204d3f8c504ff72537be7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_FishOrange
+    second: {fileID: 2100000, guid: 366512ef98c9f47fa9d30e356115b6dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_FishWhite
+    second: {fileID: 2100000, guid: 1c97ef36dedfb4dce8c1575c3b403852, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_FlagBlue
+    second: {fileID: 2100000, guid: ace34df01d707468187ec83d99b368cd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_FlagRed
+    second: {fileID: 2100000, guid: 072cf3afc78014b119254051251c18dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_FlagYellow
+    second: {fileID: 2100000, guid: bc799305656804fc3a648ba419cda7ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Flame
+    second: {fileID: 2100000, guid: b082effc3fc59477fbf5076cafbcf3be, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_FlamingoPale
+    second: {fileID: 2100000, guid: 257de78e88c1b43a2b05e3735a33dff5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_FlamingoPink
+    second: {fileID: 2100000, guid: a4cca3102ddd54ee596b9aa692075582, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_FootOrange
+    second: {fileID: 2100000, guid: 16afc9b2b1c46482092daed26b5112d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_GeyserRock
+    second: {fileID: 2100000, guid: 366384dfc51094b0a834fc8e825b30e7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Gold
+    second: {fileID: 2100000, guid: 1e8a5a442fede485ba8baaead7da50d8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Granite
+    second: {fileID: 2100000, guid: b62eea83aa130400a960dd6c5450cd3b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Grass
+    second: {fileID: 2100000, guid: f21d099bf5cd04a6485a36bfc7272752, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_GunDark
+    second: {fileID: 2100000, guid: e110d87a9c543482a80450efb591d22a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_GunYellow
+    second: {fileID: 2100000, guid: 5208a9f0edc364498a8119d35d3e23be, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Hoop
+    second: {fileID: 2100000, guid: 6f840b18995e347c8b9ddbc0b75df01d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Iron
+    second: {fileID: 2100000, guid: 81d2931bb96e1417c926e6c2b7b399b2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_JackRed
+    second: {fileID: 2100000, guid: 6bc40276ee15f48e4a30fc46c99cfe8a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_LavaGlow
+    second: {fileID: 2100000, guid: 0084b8b1c1e2b4061ba20e9ca437b07a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_LavaRock
+    second: {fileID: 2100000, guid: 91b7a8fd59b484cb7b09f5caae9376a5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Leaf
+    second: {fileID: 2100000, guid: 957f92f4024ff4b959061f35339f10d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_LeafDark
+    second: {fileID: 2100000, guid: 03d34004ef7464b7c8aab50e1d83de16, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_LeafLight
+    second: {fileID: 2100000, guid: eb81f2bc52615463b8679cfd6ff8b9ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Line
+    second: {fileID: 2100000, guid: 1b94ac4d18bd24f0f96d8efe50b27cde, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_LocoYellow
+    second: {fileID: 2100000, guid: e6d870406402843bf9be7c70a1e7f701, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Macarenia
+    second: {fileID: 2100000, guid: 7f1e08a3de7ca4a56a6ab990752aee0f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MacareniaDark
+    second: {fileID: 2100000, guid: f1faa508552c5476fb88d84ee3fc778d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MacawBlue
+    second: {fileID: 2100000, guid: 9bad25447ef954166bd3fb573e8413bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MacawRed
+    second: {fileID: 2100000, guid: c2999db4c23de4421aad87c8ea16d6f1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MacawYellow
+    second: {fileID: 2100000, guid: d0a799a75eaa2492d83c2ddb89bf828b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MantaBelly
+    second: {fileID: 2100000, guid: 9bf601fd0da49481d86c56fea186a3a7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MantaDark
+    second: {fileID: 2100000, guid: ed95423c0b954465f9d819766e6be90b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Marble
+    second: {fileID: 2100000, guid: 8398519a0a8a44393a435a80c8574867, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MarbleVein
+    second: {fileID: 2100000, guid: 9ddae5b6440164cffbffa2cefd3c1a12, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Metal
+    second: {fileID: 2100000, guid: d1949e9e2efde4e4e92c47b2cda70b74, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MetroGreen
+    second: {fileID: 2100000, guid: 7a71b6ecebf514ec9a1ae57cb6217154, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MetroGrey
+    second: {fileID: 2100000, guid: 2de792dc840004cae9722979a72a76f9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MetroWhite
+    second: {fileID: 2100000, guid: 364abf12ea07d40ed9d36541ae62c2a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Moss
+    second: {fileID: 2100000, guid: ea668c16588454c4ab57cdcc20d9aa09, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MossDark
+    second: {fileID: 2100000, guid: 1ac8a4f7772f445e288dfc60a66e5266, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MushCream
+    second: {fileID: 2100000, guid: 769021012364344c4af8ce0c77936887, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MushRed
+    second: {fileID: 2100000, guid: 08bb883cdeeae40c3a43dc3caa70dd23, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_MushStem
+    second: {fileID: 2100000, guid: 1d75bd69b2f6a44ea83137fb54bdb1a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Ochre
+    second: {fileID: 2100000, guid: bc9823841615346a4a2d49974fc3eb14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_OilBlack
+    second: {fileID: 2100000, guid: b171e9783b5324f859787169ee6148ab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_OilCan
+    second: {fileID: 2100000, guid: c78b9d4c0cadf464f904f215c043cd8e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Olive
+    second: {fileID: 2100000, guid: 6ee2c4cec5ac04b30b5d46ecc6fa2014, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Outline
+    second: {fileID: 2100000, guid: bd3cc5a5e411c4218b109c3741f03a45, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Pupil
+    second: {fileID: 2100000, guid: b8a0a5504fc0d4bf1997e71262f3ccd1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_RedRock
+    second: {fileID: 2100000, guid: bcc9842382fd0491996c7e0b572821de, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ReefRock
+    second: {fileID: 2100000, guid: cfc12434675f040a1aeda9cf95e65311, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Rock
+    second: {fileID: 2100000, guid: e4e4237bd63914698916e00f594f4f1b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_RockLight
+    second: {fileID: 2100000, guid: 5a4eb4472f01c4e95b3dcad177649847, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_RockWarm
+    second: {fileID: 2100000, guid: 5edecd80f93754cd28dfb5c1f725fdbd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Roof
+    second: {fileID: 2100000, guid: 1a385eb3f48924aa2bdb4e8380319b1c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_RoofDark
+    second: {fileID: 2100000, guid: d23dcb4e2af4a4e6d9170177e6235204, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Rope
+    second: {fileID: 2100000, guid: f39e7482bcbda4078824077b861930a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Sack
+    second: {fileID: 2100000, guid: 63467b3037c904daba5ec73310ccbd28, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Salt
+    second: {fileID: 2100000, guid: 5e433feaa49084798892b688abd1ff66, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_SaltPink
+    second: {fileID: 2100000, guid: 0f0dd7231661847f0b8e356b9221a525, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Sand
+    second: {fileID: 2100000, guid: ec12b098e71e748d693c15042471a6ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ShellGreen
+    second: {fileID: 2100000, guid: 10c7354d026d245569296bc309736a87, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ShellGreenLight
+    second: {fileID: 2100000, guid: 3793f6e8870c847ee97f6a3e6a446d1d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ShellRed
+    second: {fileID: 2100000, guid: 4698bb90d589b44abb3b88166c9df254, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ShellRedLight
+    second: {fileID: 2100000, guid: f9bd230727ff64a6cafa1119eef486f9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ShieldBlue
+    second: {fileID: 2100000, guid: 3688bb1e5a6204591807c5d0d9f44ea3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ShieldLight
+    second: {fileID: 2100000, guid: 84e6a2670a30d45f89d8e6b67ce193f2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Snow
+    second: {fileID: 2100000, guid: cd61c7cb4f7cd43d3bf0204cdf8d1afb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Spark
+    second: {fileID: 2100000, guid: f1a09b05b8f324beca1f38de566cb706, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_StarGold
+    second: {fileID: 2100000, guid: db508c9026347463fab880407ba34c18, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_StarLight
+    second: {fileID: 2100000, guid: 464464c4402874979a8f3b1e3daa363c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Steel
+    second: {fileID: 2100000, guid: 5d0c21618682a422491015c85479531b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Stone
+    second: {fileID: 2100000, guid: 9db5b3605d1e84336a1969557d196c84, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_StoneDark
+    second: {fileID: 2100000, guid: 92b7484899648461fb60b265f5fb6c9c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ToldoA
+    second: {fileID: 2100000, guid: 82c3d55997cfc4e15bf528d4f5304aab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ToldoB
+    second: {fileID: 2100000, guid: 7cde080335ab440e3894f7e79d5c9554, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ToldoFrame
+    second: {fileID: 2100000, guid: 953735749ac73446ba2dd4e2a97a4c87, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_TrophyGold
+    second: {fileID: 2100000, guid: c9231a42b37b940289106ac3d4e48e1c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_TrophyGoldDark
+    second: {fileID: 2100000, guid: 1775bdaeae2bd4bbb9b3a6488ab545e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_TrophyGoldLight
+    second: {fileID: 2100000, guid: b7c8693b75add4f9f9d4e01fb2adf84a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Trunk
+    second: {fileID: 2100000, guid: 4840cea8b60f745e98bfe8158fcd4706, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_TurboBlue
+    second: {fileID: 2100000, guid: 7d3b96da7eb724432aaa1ef00b1d6b26, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_TurboRed
+    second: {fileID: 2100000, guid: bdb145436d79a444ba20689c4cc16cf7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Tyre
+    second: {fileID: 2100000, guid: abf8647be981a491d8565a40df4ce42c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_VentRock
+    second: {fileID: 2100000, guid: d62cce3995b7f4549bb3ba53cf75741b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_VentWater
+    second: {fileID: 2100000, guid: 176312275166b4839a77249089368b30, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_WallBlue
+    second: {fileID: 2100000, guid: d22eb8ea1501f4ebeb902b85cb1c8cd3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_WallGreen
+    second: {fileID: 2100000, guid: ebb5b56e55f2f42f3b8b47e4a02ffbd4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_WallOrange
+    second: {fileID: 2100000, guid: 053cfbd7157f34e11a202d60d3c209a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_WallPink
+    second: {fileID: 2100000, guid: 2b4a90b14a66741ae8cfb45666c49667, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_WallTeal
+    second: {fileID: 2100000, guid: 38d0be9fabf5b4ea1b4cde95f1339341, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_WallWhite
+    second: {fileID: 2100000, guid: 156511c4ada8940859eed41cb74cc7d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_WallYellow
+    second: {fileID: 2100000, guid: 66261e47929bd47d8a42532a9b45299b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Weed
+    second: {fileID: 2100000, guid: 28bdc89a4f92940fea594fcf35325811, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Window
+    second: {fileID: 2100000, guid: 948fef87c712043a58b5dd86711e9d5c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_Wood
+    second: {fileID: 2100000, guid: 93872758d8ff3492faf276f3c2d03bbc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_WoodDark
+    second: {fileID: 2100000, guid: 74eca2dff07e148678b24ea0859cc39f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_WoodLight
+    second: {fileID: 2100000, guid: 473753d8f20704ffa89fa12ffc274ae4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ZBlue
+    second: {fileID: 2100000, guid: 8b329551f61904d428ede4086b38ba8a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ZGreen
+    second: {fileID: 2100000, guid: 26c696ec45659405f8517adab670e194, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ZPurple
+    second: {fileID: 2100000, guid: 8639302f406a5470ea0c079708f44367, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ZRed
+    second: {fileID: 2100000, guid: 5923b147aca4d4dd8b11cf5064dbfc97, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GT_ZYellow
+    second: {fileID: 2100000, guid: 5a3bb80271f61409aa0b5280474f4f71, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 0
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

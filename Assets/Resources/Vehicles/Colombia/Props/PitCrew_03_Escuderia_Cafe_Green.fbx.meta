@@ -1,0 +1,436 @@
+fileFormatVersion: 2
+guid: a49af91a8b1fd41d48eabfa8b2b35882
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Burlap_FiqueCafe
+    second: {fileID: 2100000, guid: 382c7c026fd20492f81661ad5a668969, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Cake_GoldenCrumb
+    second: {fileID: 2100000, guid: 99355efbdb2ba464f86b9bb44cd9f417, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Chassis_Charcoal
+    second: {fileID: 2100000, guid: c06a3e349eea940a391da67fd8962491, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Chiva_Fileteado
+    second: {fileID: 2100000, guid: d2055ea9aaab34138967a9ae1e0087d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Choco_DarkGlaze
+    second: {fileID: 2100000, guid: 0107ef1a8b4c34f719134e6da7080a1b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_CocaCola_Red
+    second: {fileID: 2100000, guid: f99b7da7b015e4c299a6f4bef78b044e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Cola_LiquidDark
+    second: {fileID: 2100000, guid: dd8303acacead4c2788f62851dbd8963, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Empanada_Crispy
+    second: {fileID: 2100000, guid: 8ab0d3573dc6a4719bbc65b83914fb4b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Flag_MillosCheck
+    second: {fileID: 2100000, guid: 9e4be3d54a05b4ce0af95b9be7d1d946, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Flower_OrchidPurp
+    second: {fileID: 2100000, guid: bcd5a827d946043679245925f0833110, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Fur_Capybara
+    second: {fileID: 2100000, guid: 5d977e40dec414868a14d13923174aa1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Fur_CapybaraSnout
+    second: {fileID: 2100000, guid: cca994c272b47410ba3749f33f2aa5f7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Gem_MuzoEmerald
+    second: {fileID: 2100000, guid: b682aa8ce5afc4077926e6913abb5a69, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Gold_MuiscaFiligree
+    second: {fileID: 2100000, guid: 43f35aa93d65340c4802ee953ff9bc42, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Hazard_YellowBlack
+    second: {fileID: 2100000, guid: 29e27ece1336a49dfa87d4f99c7515f8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Hummingbird_Irid
+    second: {fileID: 2100000, guid: 4dda6f7bbd4e748099f2674b58241869, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_IceCream_Strawberry
+    second: {fileID: 2100000, guid: c1805a792ae5e4872af6014d4420a38f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_LED_AmberB99
+    second: {fileID: 2100000, guid: eff25c211b654461abe8d2336c867955, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Lamp_Headlight
+    second: {fileID: 2100000, guid: 1702fd1d7b2024903ab4f921697736ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Lamp_Taillight
+    second: {fileID: 2100000, guid: fbd95be24c3144ead940ee6cc5405d70, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Leather_SaddleTan
+    second: {fileID: 2100000, guid: 773b09ca0dc974f7f8bcd46d39f317fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Leather_SeatDark
+    second: {fileID: 2100000, guid: 1b00439a8200a4bc7990767a04a94df8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Medal_Bronze
+    second: {fileID: 2100000, guid: 72c35399453cb44d6840fc9e8f120828, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Medal_Silver
+    second: {fileID: 2100000, guid: 0d8bdd486221349df8b67adfcbdb3a4b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Metal_Chrome
+    second: {fileID: 2100000, guid: ec6f28cec31114cb99f7712c7f0a92e1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Metal_CopperGreca
+    second: {fileID: 2100000, guid: 701637abde58b41b283716b958cc38dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Metal_GoldBrass
+    second: {fileID: 2100000, guid: b15abe338cfdb473c86ec73598a3463f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Miao_BandOrange
+    second: {fileID: 2100000, guid: 799182519d09048cbbe382a962e4b21c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Miao_BootMauve
+    second: {fileID: 2100000, guid: e284d73746de24e89804b1a1a2dca15a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Miao_EyeViolet
+    second: {fileID: 2100000, guid: ed613a3968eaf4d8b908518fb74b4053, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Miao_GlassesPink
+    second: {fileID: 2100000, guid: 3d816b7e1ec024a8493b370d520a7c8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Miao_HairBlonde
+    second: {fileID: 2100000, guid: d56913a5b8ae843a78d329de84598f83, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Miao_Mouth
+    second: {fileID: 2100000, guid: fe1f763fa03ec4395994ea30c5afadf7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Miao_Olive
+    second: {fileID: 2100000, guid: 2dfc36c68329c438faca190a93c20ec0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Miao_OliveDark
+    second: {fileID: 2100000, guid: ec597fb38e5924bb18603ae58d6ed69f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Miao_OutfitLilac
+    second: {fileID: 2100000, guid: 7f0e6a6cb33cd4edcb11883978c728fd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Miao_Skin
+    second: {fileID: 2100000, guid: 788c98f305d19421fb81fe92220d0141, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Miao_TurbineRose
+    second: {fileID: 2100000, guid: 7996fe6580c994b8fbc8ff15b9aec2d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Miao_TurbineRoseLight
+    second: {fileID: 2100000, guid: 7adf7b13bbb8e42d5a4d16c5f3510c0a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_ChivaYellow
+    second: {fileID: 2100000, guid: c0c741da94638418598d814ca8315439, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_MarimondaCyn
+    second: {fileID: 2100000, guid: 5cce1f05f5a6147ebab7acf332a8ceaa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_MarimondaGrn
+    second: {fileID: 2100000, guid: 0c56d4cbf8aae4d2e98410264fbc04d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_MarimondaMag
+    second: {fileID: 2100000, guid: e871e37acb3924fd1b9f626cff5419cc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_MillosBlue
+    second: {fileID: 2100000, guid: 6ee01dc2831514b9aa3b8523982ce6fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_PureWhite
+    second: {fileID: 2100000, guid: d1ec0f98088bb4f91bdb8f9c15024011, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_SantaFeMane
+    second: {fileID: 2100000, guid: e6308c9a1fc3f4ad78bce71907558917, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_SantaFeRed
+    second: {fileID: 2100000, guid: 0dca7272d10064ce1a598e4b40877989, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_SilletaBlue
+    second: {fileID: 2100000, guid: cc3b4ca61a7c1468b870e2dd2b155951, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_SilletaCream
+    second: {fileID: 2100000, guid: 03b1d26c995f84e6d8fc1dfcb6bb7646, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_TransMiRed
+    second: {fileID: 2100000, guid: a6994bea755024f9ba50fda24545014b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_TransMiYellow
+    second: {fileID: 2100000, guid: ff3f2e85369114c398296c1ca60dc9ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_WrapperOrange
+    second: {fileID: 2100000, guid: 5f2a8c552f8e5476e8c4ec039ce6d564, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Paint_YipaoGreen
+    second: {fileID: 2100000, guid: d1ac156dcfbf54c3ca58872e6601c2b1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Plantain_Green
+    second: {fileID: 2100000, guid: 54f7869fc4a124c96922df44f2a1fb0e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Plasma_NitroBlue
+    second: {fileID: 2100000, guid: b0849c77948fd43ba82fa14392950e24, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Plasma_NitroFire
+    second: {fileID: 2100000, guid: 850c1fd1839da4a70af29d0a2faae770, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Repair_NeonGreen
+    second: {fileID: 2100000, guid: c5970d5abd6b34ab199bd60f22b807a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Soda_ManzanaRosa
+    second: {fileID: 2100000, guid: 11421a7e3d2094a838359c1b814dedb8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Tire_HexRubber
+    second: {fileID: 2100000, guid: 46e71f00e62704ba79d4cbf5cc428c9d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Tire_Whitewall
+    second: {fileID: 2100000, guid: f19e652e07e134f2b88c3b418f4ba7c2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Weave_Vueltiao
+    second: {fileID: 2100000, guid: 0cbaf7d0ca52e4549826c8e077a7e915, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Windshield_Glass
+    second: {fileID: 2100000, guid: 42e2cffcf714a4ab6b9bba8d1080307c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cel_Wood_Artisanal
+    second: {fileID: 2100000, guid: 7bcabe0f854e24db795c7023fe48cea3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Kart_Toon_Outline
+    second: {fileID: 2100000, guid: 6e53152e670374567a36440bab2d911e, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 0
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

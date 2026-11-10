@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "unity-mcp": {
+      "type": "stdio",
+      "command": "/Users/luiispineda/.unity/relay/relay_mac_arm64.app/Contents/MacOS/relay_mac_arm64",
+      "args": [
+        "--mcp",
+        "--project-path",
+        "/Users/luiispineda/Kart Wars"
+      ],
+      "env": {}
+    },
+    "figma": {
+      "type": "http",
+      "url": "https://mcp.figma.com/mcp"
+    },
+    "blender": {
+      "type": "stdio",
+      "command": "/Users/luiispineda/.local/bin/uvx",
+      "args": [
+        "mcp-for-blender"
+      ]
+    },
+    "rive": {
+      "type": "stdio",
+      "command": "/Users/luiispineda/.gemini/antigravity/bin/rive-mcp-server",
+      "args": []
+    }
+  }
+}

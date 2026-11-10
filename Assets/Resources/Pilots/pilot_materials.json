@@ -1,0 +1,540 @@
+{
+ "M_PEAK_Skin_01_Azulito": {
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "texture": "face_01_Azulito"
+ },
+ "M_PEAK_Suit_01_Azulito": {
+  "color": [
+   0.94,
+   0.96,
+   1.0
+  ]
+ },
+ "M_PEAK_Accent_01_Azulito": {
+  "color": [
+   0.16,
+   0.48,
+   0.96
+  ]
+ },
+ "M_PEAK_Dark_01_Azulito": {
+  "color": [
+   0.1,
+   0.16,
+   0.34
+  ]
+ },
+ "M_PEAK_CheckerWhite": {
+  "color": [
+   0.96,
+   0.96,
+   0.97
+  ]
+ },
+ "M_PEAK_FlagCO": {
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "texture": "T_PEAK_FlagCO"
+ },
+ "M_PEAK_Patch_01_Azulito": {
+  "color": [
+   0.16,
+   0.48,
+   0.96
+  ]
+ },
+ "M_PEAK_Skin_02_Limon": {
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "texture": "face_02_Limon"
+ },
+ "M_PEAK_Suit_02_Limon": {
+  "color": [
+   0.78,
+   0.95,
+   0.18
+  ]
+ },
+ "M_PEAK_Accent_02_Limon": {
+  "color": [
+   0.16,
+   0.18,
+   0.22
+  ]
+ },
+ "M_PEAK_Dark_02_Limon": {
+  "color": [
+   0.12,
+   0.13,
+   0.16
+  ]
+ },
+ "M_PEAK_Patch_02_Limon": {
+  "color": [
+   0.97,
+   0.97,
+   0.98
+  ]
+ },
+ "M_PEAK_Skin_03_Mandarina": {
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "texture": "face_03_Mandarina"
+ },
+ "M_PEAK_Suit_03_Mandarina": {
+  "color": [
+   0.15,
+   0.15,
+   0.19
+  ]
+ },
+ "M_PEAK_Accent_03_Mandarina": {
+  "color": [
+   1.0,
+   0.52,
+   0.12
+  ]
+ },
+ "M_PEAK_Dark_03_Mandarina": {
+  "color": [
+   0.1,
+   0.1,
+   0.13
+  ]
+ },
+ "M_PEAK_Patch_03_Mandarina": {
+  "color": [
+   0.97,
+   0.97,
+   0.98
+  ]
+ },
+ "M_PEAK_Skin_04_Morita": {
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "texture": "face_04_Morita"
+ },
+ "M_PEAK_Suit_04_Morita": {
+  "color": [
+   0.56,
+   0.27,
+   0.86
+  ]
+ },
+ "M_PEAK_Accent_04_Morita": {
+  "color": [
+   1.0,
+   0.8,
+   0.22
+  ]
+ },
+ "M_PEAK_Dark_04_Morita": {
+  "color": [
+   0.16,
+   0.12,
+   0.26
+  ]
+ },
+ "M_PEAK_Patch_04_Morita": {
+  "color": [
+   0.97,
+   0.97,
+   0.98
+  ]
+ },
+ "M_PEAK_Skin_05_Dorado": {
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "texture": "face_05_Dorado"
+ },
+ "M_PEAK_Suit_05_Dorado": {
+  "color": [
+   1.0,
+   0.8,
+   0.16
+  ]
+ },
+ "M_PEAK_Accent_05_Dorado": {
+  "color": [
+   0.16,
+   0.16,
+   0.2
+  ]
+ },
+ "M_PEAK_Dark_05_Dorado": {
+  "color": [
+   0.12,
+   0.12,
+   0.15
+  ]
+ },
+ "M_PEAK_Patch_05_Dorado": {
+  "color": [
+   0.97,
+   0.97,
+   0.98
+  ]
+ },
+ "M_PEAK_Skin_06_Coral": {
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "texture": "face_06_Coral"
+ },
+ "M_PEAK_Suit_06_Coral": {
+  "color": [
+   0.9,
+   0.2,
+   0.22
+  ]
+ },
+ "M_PEAK_Accent_06_Coral": {
+  "color": [
+   0.96,
+   0.96,
+   0.98
+  ]
+ },
+ "M_PEAK_Dark_06_Coral": {
+  "color": [
+   0.14,
+   0.12,
+   0.15
+  ]
+ },
+ "M_PEAK_Patch_06_Coral": {
+  "color": [
+   0.97,
+   0.97,
+   0.98
+  ]
+ },
+ "M_PEAK_Skin_07_Menta": {
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "texture": "face_07_Menta"
+ },
+ "M_PEAK_Suit_07_Menta": {
+  "color": [
+   0.16,
+   0.76,
+   0.66
+  ]
+ },
+ "M_PEAK_Accent_07_Menta": {
+  "color": [
+   0.14,
+   0.18,
+   0.22
+  ]
+ },
+ "M_PEAK_Dark_07_Menta": {
+  "color": [
+   0.1,
+   0.13,
+   0.16
+  ]
+ },
+ "M_PEAK_Patch_07_Menta": {
+  "color": [
+   0.97,
+   0.97,
+   0.98
+  ]
+ },
+ "M_PEAK_Skin_08_Rosa": {
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "texture": "face_08_Rosa"
+ },
+ "M_PEAK_Suit_08_Rosa": {
+  "color": [
+   1.0,
+   0.46,
+   0.72
+  ]
+ },
+ "M_PEAK_Accent_08_Rosa": {
+  "color": [
+   0.98,
+   0.98,
+   1.0
+  ]
+ },
+ "M_PEAK_Dark_08_Rosa": {
+  "color": [
+   0.24,
+   0.14,
+   0.26
+  ]
+ },
+ "M_PEAK_Patch_08_Rosa": {
+  "color": [
+   0.97,
+   0.97,
+   0.98
+  ]
+ },
+ "M_PEAK_Skin_09_Nieve": {
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "texture": "face_09_Nieve"
+ },
+ "M_PEAK_Suit_09_Nieve": {
+  "color": [
+   0.95,
+   0.96,
+   0.98
+  ]
+ },
+ "M_PEAK_Accent_09_Nieve": {
+  "color": [
+   0.16,
+   0.16,
+   0.22
+  ]
+ },
+ "M_PEAK_Dark_09_Nieve": {
+  "color": [
+   0.12,
+   0.12,
+   0.16
+  ]
+ },
+ "M_PEAK_Patch_09_Nieve": {
+  "color": [
+   0.16,
+   0.16,
+   0.22
+  ]
+ },
+ "M_PEAK_Skin_10_Cacao": {
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "texture": "face_10_Cacao"
+ },
+ "M_PEAK_Suit_10_Cacao": {
+  "color": [
+   0.17,
+   0.17,
+   0.38
+  ]
+ },
+ "M_PEAK_Accent_10_Cacao": {
+  "color": [
+   0.96,
+   0.88,
+   0.68
+  ]
+ },
+ "M_PEAK_Dark_10_Cacao": {
+  "color": [
+   0.1,
+   0.1,
+   0.18
+  ]
+ },
+ "M_PEAK_Patch_10_Cacao": {
+  "color": [
+   0.97,
+   0.97,
+   0.98
+  ]
+ },
+ "M_PEAK_Prop_Acordeon": {
+  "color": [
+   0.86,
+   0.22,
+   0.2
+  ]
+ },
+ "M_PEAK_Prop_Aviator": {
+  "color": [
+   0.48,
+   0.33,
+   0.22
+  ]
+ },
+ "M_PEAK_Prop_Canasto": {
+  "color": [
+   0.76,
+   0.56,
+   0.32
+  ]
+ },
+ "M_PEAK_Prop_Eyepatch": {
+  "color": [
+   0.12,
+   0.1,
+   0.15
+  ]
+ },
+ "M_PEAK_Prop_Garland": {
+  "color": [
+   0.96,
+   0.45,
+   0.72
+  ]
+ },
+ "M_PEAK_Prop_Helmet": {
+  "color": [
+   0.88,
+   0.22,
+   0.22
+  ]
+ },
+ "M_PEAK_Prop_Shades": {
+  "color": [
+   0.1,
+   0.1,
+   0.14
+  ]
+ },
+ "M_PEAK_Prop_MochilaBingBong": {
+  "color": [
+   0.68,
+   0.42,
+   0.26
+  ]
+ },
+ "M_PEAK_Prop_MochilaCuerda": {
+  "color": [
+   0.55,
+   0.36,
+   0.24
+  ]
+ },
+ "M_PEAK_Prop_NitroTanks": {
+  "color": [
+   0.28,
+   0.65,
+   0.95
+  ]
+ },
+ "M_PEAK_Prop_Propeller": {
+  "color": [
+   0.95,
+   0.35,
+   0.32
+  ]
+ },
+ "M_PEAK_Cap_01_Azulito": {
+  "color": [
+   0.16,
+   0.48,
+   0.96
+  ]
+ },
+ "M_PEAK_Cap_02_Limon": {
+  "color": [
+   0.78,
+   0.95,
+   0.18
+  ]
+ },
+ "M_PEAK_Cap_03_Mandarina": {
+  "color": [
+   0.15,
+   0.15,
+   0.19
+  ]
+ },
+ "M_PEAK_Cap_04_Morita": {
+  "color": [
+   0.56,
+   0.27,
+   0.86
+  ]
+ },
+ "M_PEAK_Prop_Vueltiao": {
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "texture": "vueltiao_weave"
+ },
+ "M_PEAK_Prop_Glasses": {
+  "color": [
+   0.14,
+   0.12,
+   0.18
+  ]
+ },
+ "M_PEAK_Ink": {
+  "color": [
+   0.06,
+   0.05,
+   0.1
+  ],
+  "ink": true
+ },
+ "M_PEAK_CrewTop": {
+  "color": [
+   0.92,
+   0.92,
+   0.94
+  ]
+ },
+ "M_PEAK_CrewPants": {
+  "color": [
+   0.06,
+   0.065,
+   0.08
+  ]
+ },
+ "M_PEAK_HiVis": {
+  "color": [
+   0.75,
+   1.0,
+   0.08
+  ]
+ },
+ "M_PEAK_ToolBelt": {
+  "color": [
+   0.2,
+   0.09,
+   0.035
+  ]
+ },
+ "M_PEAK_Headset": {
+  "color": [
+   0.02,
+   0.02,
+   0.025
+  ]
+ }
+}

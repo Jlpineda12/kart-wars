@@ -1,0 +1,173 @@
+{
+  "asset_pack": "Kart_Wars_Colombia_10_Modular_Karts",
+  "style": "2K_Cel_Shaded_With_Toon_Ink_Border",
+  "standardized_sockets_local_meters": {
+    "Body_Origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Socket_Driver": [
+      0.0,
+      0.1,
+      0.22
+    ],
+    "Socket_Wheel_FL": [
+      -0.56,
+      -0.68,
+      0.25
+    ],
+    "Socket_Wheel_FR": [
+      0.56,
+      -0.68,
+      0.25
+    ],
+    "Socket_Wheel_RL": [
+      -0.6,
+      0.68,
+      0.27
+    ],
+    "Socket_Wheel_RR": [
+      0.6,
+      0.68,
+      0.27
+    ],
+    "Socket_Front_Prop": [
+      0.0,
+      -1.16,
+      0.23
+    ],
+    "Socket_Rear_Turbo": [
+      0.0,
+      0.94,
+      0.52
+    ],
+    "Socket_Topper": [
+      -0.36,
+      0.5,
+      0.68
+    ]
+  },
+  "karts_and_interchangeable_parts": [
+    {
+      "id": 1,
+      "slug": "Millonarios",
+      "display_name": "El Embajador Azul",
+      "kart_root_object": "Kart_01_Millonarios",
+      "body_mesh": "Body_01_Millonarios",
+      "wheel_mesh": "Wheel_01_Millonarios_Estadio",
+      "front_prop_mesh": "PropFront_01_Millonarios_Escudo",
+      "rear_turbo_mesh": "PropTurbo_01_Millonarios_Hinchada",
+      "topper_prop_mesh": "PropTopper_01_Millonarios_Banderin",
+      "blueprint_file": "01_blueprint_kart_millonarios.jpg"
+    },
+    {
+      "id": 2,
+      "slug": "SantaFe",
+      "display_name": "El Leon Cardenal",
+      "kart_root_object": "Kart_02_SantaFe",
+      "body_mesh": "Body_02_SantaFe",
+      "wheel_mesh": "Wheel_02_SantaFe_Garra",
+      "front_prop_mesh": "PropFront_02_SantaFe_Melena",
+      "rear_turbo_mesh": "PropTurbo_02_SantaFe_Corona",
+      "topper_prop_mesh": "PropTopper_02_SantaFe_InsigniaLeon",
+      "blueprint_file": "02_blueprint_kart_santafe.jpg"
+    },
+    {
+      "id": 3,
+      "slug": "Cafe_Yipao",
+      "display_name": "Yipao Cafetero Willys",
+      "kart_root_object": "Kart_03_Cafe_Yipao",
+      "body_mesh": "Body_03_Cafe_Yipao",
+      "wheel_mesh": "Wheel_03_Yipao_GranoCafe",
+      "front_prop_mesh": "PropFront_03_Yipao_Wincher",
+      "rear_turbo_mesh": "PropTurbo_03_Yipao_GrecaCafe",
+      "topper_prop_mesh": "PropTopper_03_Yipao_Canasto",
+      "blueprint_file": "03_blueprint_kart_cafe_yipao.jpg"
+    },
+    {
+      "id": 4,
+      "slug": "Chiva_Rumbera",
+      "display_name": "La Chiva Rumbera",
+      "kart_root_object": "Kart_04_Chiva_Rumbera",
+      "body_mesh": "Body_04_Chiva_Rumbera",
+      "wheel_mesh": "Wheel_04_Chiva_Fileteada",
+      "front_prop_mesh": "PropFront_04_Chiva_Cromada",
+      "rear_turbo_mesh": "PropTurbo_04_Chiva_Tambora",
+      "topper_prop_mesh": "PropTopper_04_Chiva_Corneta",
+      "blueprint_file": "04_blueprint_kart_chiva_rumbera.jpg"
+    },
+    {
+      "id": 5,
+      "slug": "Carnaval_Marimonda",
+      "display_name": "Marimonda Turbo",
+      "kart_root_object": "Kart_05_Carnaval_Marimonda",
+      "body_mesh": "Body_05_Carnaval_Marimonda",
+      "wheel_mesh": "Wheel_05_Carnaval_Vueltiao",
+      "front_prop_mesh": "PropFront_05_Carnaval_Corbata",
+      "rear_turbo_mesh": "PropTurbo_05_Carnaval_Maracas",
+      "topper_prop_mesh": "PropTopper_05_Carnaval_Torito",
+      "blueprint_file": "05_blueprint_kart_carnaval_marimonda.jpg"
+    },
+    {
+      "id": 6,
+      "slug": "ElDorado_Muisca",
+      "display_name": "El Dorado Muisca",
+      "kart_root_object": "Kart_06_ElDorado_Muisca",
+      "body_mesh": "Body_06_ElDorado_Muisca",
+      "wheel_mesh": "Wheel_06_ElDorado_SolMuisca",
+      "front_prop_mesh": "PropFront_06_ElDorado_Jaguar",
+      "rear_turbo_mesh": "PropTurbo_06_ElDorado_Quimbaya",
+      "topper_prop_mesh": "PropTopper_06_ElDorado_CetroSol",
+      "blueprint_file": "06_blueprint_kart_eldorado_muisca.jpg"
+    },
+    {
+      "id": 7,
+      "slug": "Tienda_Chocoramo",
+      "display_name": "Tienda Retro Turbo",
+      "kart_root_object": "Kart_07_Tienda_Chocoramo",
+      "body_mesh": "Body_07_Tienda_Chocoramo",
+      "wheel_mesh": "Wheel_07_Tienda_TapaCorona",
+      "front_prop_mesh": "PropFront_07_Tienda_Ponque",
+      "rear_turbo_mesh": "PropTurbo_07_Tienda_GaseosaRosa",
+      "topper_prop_mesh": "PropTopper_07_Tienda_Empanada",
+      "blueprint_file": "07_blueprint_kart_tienda_chocoramo.jpg"
+    },
+    {
+      "id": 8,
+      "slug": "TransMilenio_B99",
+      "display_name": "Expreso Capitalino B99",
+      "kart_root_object": "Kart_08_TransMilenio_B99",
+      "body_mesh": "Body_08_TransMilenio_B99",
+      "wheel_mesh": "Wheel_08_TransMi_Turbina",
+      "front_prop_mesh": "PropFront_08_TransMi_Registradora",
+      "rear_turbo_mesh": "PropTurbo_08_TransMi_Articulado",
+      "topper_prop_mesh": "PropTopper_08_TransMi_Semaforo",
+      "blueprint_file": "08_blueprint_kart_transmilenio_bogota.jpg"
+    },
+    {
+      "id": 9,
+      "slug": "Silletero_Flores",
+      "display_name": "Silletero de las Flores",
+      "kart_root_object": "Kart_09_Silletero_Flores",
+      "body_mesh": "Body_09_Silletero_Flores",
+      "wheel_mesh": "Wheel_09_Silletero_Orquidea",
+      "front_prop_mesh": "PropFront_09_Silletero_Colibri",
+      "rear_turbo_mesh": "PropTurbo_09_Silletero_Silleta",
+      "topper_prop_mesh": "PropTopper_09_Silletero_Farolito",
+      "blueprint_file": "09_blueprint_kart_silletero_medellin.jpg"
+    },
+    {
+      "id": 10,
+      "slug": "Chiguiro_Llanero",
+      "display_name": "Chiguiro de los Llanos",
+      "kart_root_object": "Kart_10_Chiguiro_Llanero",
+      "body_mesh": "Body_10_Chiguiro_Llanero",
+      "wheel_mesh": "Wheel_10_Chiguiro_Pantanera",
+      "front_prop_mesh": "PropFront_10_Chiguiro_LazoCuernos",
+      "rear_turbo_mesh": "PropTurbo_10_Chiguiro_ArpaLlanera",
+      "topper_prop_mesh": "PropTopper_10_Chiguiro_Sombrero",
+      "blueprint_file": "10_blueprint_kart_chiguiro_llanero.jpg"
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "kit_name": "Props_Mapas_Colombia_Procedural_Kit",
+  "unity_resources_prefix": "Vehicles/Colombia/Props/",
+  "visual_style": "3-Band Stepped Cel-Shading + ToonInkBorder Inverted-Hull Solidify Outline",
+  "coordinate_convention": "Single-mesh, grounded at Y=0 in Unity (Z=0 in Blender), front=+Z in Unity (-Y in Blender)",
+  "props": [
+    {
+      "name": "Prop_Tree_01_Ceiba_Amazona",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Tree_01_Ceiba_Amazona",
+      "category": "tree",
+      "hazard_kind": "",
+      "biomes": "Jungle,Amazonas,CiudadPerdida",
+      "dimensions_blender_xyz_m": [
+        8.51,
+        7.499,
+        9.35
+      ],
+      "base_polygons": 3136
+    },
+    {
+      "name": "Prop_Tree_02_Guadua_Bambu_Cluster",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Tree_02_Guadua_Bambu_Cluster",
+      "category": "tree",
+      "hazard_kind": "",
+      "biomes": "Jungle,Cocora,Guatape",
+      "dimensions_blender_xyz_m": [
+        3.611,
+        2.954,
+        6.884
+      ],
+      "base_polygons": 3956
+    },
+    {
+      "name": "Prop_Tree_03_Frailejon_Paramo",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Tree_03_Frailejon_Paramo",
+      "category": "tree",
+      "hazard_kind": "",
+      "biomes": "Snow,ParamoSumapaz,NevadoRuiz",
+      "dimensions_blender_xyz_m": [
+        1.949,
+        1.949,
+        3.592
+      ],
+      "base_polygons": 3192
+    },
+    {
+      "name": "Prop_Tree_04_Guayacan_Amarillo",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Tree_04_Guayacan_Amarillo",
+      "category": "tree",
+      "hazard_kind": "",
+      "biomes": "Guatape,Cali,Beach,Cocora",
+      "dimensions_blender_xyz_m": [
+        4.965,
+        4.076,
+        6.496
+      ],
+      "base_polygons": 1528
+    },
+    {
+      "name": "Prop_Tree_05_Palma_Caribe_Cocotero",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Tree_05_Palma_Caribe_Cocotero",
+      "category": "tree",
+      "hazard_kind": "",
+      "biomes": "Beach,Cartagena,CaboDeLaVela",
+      "dimensions_blender_xyz_m": [
+        4.546,
+        4.546,
+        6.625
+      ],
+      "base_polygons": 1614
+    },
+    {
+      "name": "Prop_Tree_06_Cactus_Tatacoa",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Tree_06_Cactus_Tatacoa",
+      "category": "tree",
+      "hazard_kind": "",
+      "biomes": "Canyon,Tatacoa,CaboDeLaVela",
+      "dimensions_blender_xyz_m": [
+        2.335,
+        1.673,
+        4.116
+      ],
+      "base_polygons": 900
+    },
+    {
+      "name": "Prop_Flora_07_Victoria_Regia_Pad",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Flora_07_Victoria_Regia_Pad",
+      "category": "flora_platform",
+      "hazard_kind": "",
+      "biomes": "Jungle,Amazonas,CanoCristales",
+      "dimensions_blender_xyz_m": [
+        3.822,
+        3.822,
+        0.507
+      ],
+      "base_polygons": 2244
+    },
+    {
+      "name": "Prop_House_01_Casa_Paisa_Zocalos",
+      "resources_path": "Vehicles/Colombia/Props/Prop_House_01_Casa_Paisa_Zocalos",
+      "category": "house",
+      "hazard_kind": "",
+      "biomes": "Guatape,Cocora,Andes",
+      "dimensions_blender_xyz_m": [
+        5.889,
+        5.664,
+        6.331
+      ],
+      "base_polygons": 2662
+    },
+    {
+      "name": "Prop_House_02_Hacienda_Cafetera",
+      "resources_path": "Vehicles/Colombia/Props/Prop_House_02_Hacienda_Cafetera",
+      "category": "house",
+      "hazard_kind": "",
+      "biomes": "Jungle,Cocora,Guatape",
+      "dimensions_blender_xyz_m": [
+        6.789,
+        5.179,
+        4.762
+      ],
+      "base_polygons": 2102
+    },
+    {
+      "name": "Prop_House_03_Casa_Colonial_Cartagena",
+      "resources_path": "Vehicles/Colombia/Props/Prop_House_03_Casa_Colonial_Cartagena",
+      "category": "house",
+      "hazard_kind": "",
+      "biomes": "Beach,Cartagena",
+      "dimensions_blender_xyz_m": [
+        5.689,
+        5.271,
+        6.768
+      ],
+      "base_polygons": 2544
+    },
+    {
+      "name": "Prop_House_04_Casa_Comuna13_Graffiti",
+      "resources_path": "Vehicles/Colombia/Props/Prop_House_04_Casa_Comuna13_Graffiti",
+      "category": "house",
+      "hazard_kind": "",
+      "biomes": "NeonCity,Comuna13,Bogota,Cali",
+      "dimensions_blender_xyz_m": [
+        4.967,
+        4.246,
+        6.751
+      ],
+      "base_polygons": 804
+    },
+    {
+      "name": "Prop_House_05_Arcos_VillaDeLeyva",
+      "resources_path": "Vehicles/Colombia/Props/Prop_House_05_Arcos_VillaDeLeyva",
+      "category": "house",
+      "hazard_kind": "",
+      "biomes": "Canyon,VillaDeLeyva,LasLajas,Bogota",
+      "dimensions_blender_xyz_m": [
+        6.939,
+        4.279,
+        5.592
+      ],
+      "base_polygons": 2736
+    },
+    {
+      "name": "Prop_House_06_Kiosco_Playa_Wayuu",
+      "resources_path": "Vehicles/Colombia/Props/Prop_House_06_Kiosco_Playa_Wayuu",
+      "category": "house",
+      "hazard_kind": "",
+      "biomes": "Beach,Canyon,CaboDeLaVela",
+      "dimensions_blender_xyz_m": [
+        5.268,
+        5.322,
+        4.543
+      ],
+      "base_polygons": 876
+    },
+    {
+      "name": "Prop_Crate_01_Bultos_Cafe_Colombia",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Crate_01_Bultos_Cafe_Colombia",
+      "category": "crate",
+      "hazard_kind": "",
+      "biomes": "All,Cocora,Guatape",
+      "dimensions_blender_xyz_m": [
+        1.996,
+        1.606,
+        1.186
+      ],
+      "base_polygons": 1478
+    },
+    {
+      "name": "Prop_Crate_02_Huacal_Frutas_Tropicales",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Crate_02_Huacal_Frutas_Tropicales",
+      "category": "crate",
+      "hazard_kind": "",
+      "biomes": "All,Beach,Cartagena,Guatape",
+      "dimensions_blender_xyz_m": [
+        1.944,
+        0.9,
+        1.256
+      ],
+      "base_polygons": 3258
+    },
+    {
+      "name": "Prop_Crate_03_Cajas_Chocoramo_Tienda",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Crate_03_Cajas_Chocoramo_Tienda",
+      "category": "crate",
+      "hazard_kind": "",
+      "biomes": "All,NeonCity,Comuna13,Bogota",
+      "dimensions_blender_xyz_m": [
+        1.805,
+        1.467,
+        1.502
+      ],
+      "base_polygons": 560
+    },
+    {
+      "name": "Prop_Crate_04_Contenedor_Puerto_Cali",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Crate_04_Contenedor_Puerto_Cali",
+      "category": "container",
+      "hazard_kind": "",
+      "biomes": "NeonCity,Beach,CaliPort",
+      "dimensions_blender_xyz_m": [
+        2.656,
+        5.676,
+        2.576
+      ],
+      "base_polygons": 1306
+    },
+    {
+      "name": "Prop_Culture_05_Cabina_Metrocable",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Culture_05_Cabina_Metrocable",
+      "category": "culture_landmark",
+      "hazard_kind": "",
+      "biomes": "NeonCity,Comuna13,Monserrate",
+      "dimensions_blender_xyz_m": [
+        2.181,
+        2.122,
+        3.536
+      ],
+      "base_polygons": 584
+    },
+    {
+      "name": "Prop_Culture_06_Pico_Champetero_Tower",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Culture_06_Pico_Champetero_Tower",
+      "category": "culture_landmark",
+      "hazard_kind": "",
+      "biomes": "Beach,NeonCity,Cartagena,Cali",
+      "dimensions_blender_xyz_m": [
+        2.965,
+        1.791,
+        3.676
+      ],
+      "base_polygons": 2038
+    },
+    {
+      "name": "Prop_Hazard_01_Estatua_SanAgustin",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Hazard_01_Estatua_SanAgustin",
+      "category": "hazard_pillar",
+      "hazard_kind": "Pillars",
+      "biomes": "Jungle,SanAgustin,CiudadPerdida",
+      "dimensions_blender_xyz_m": [
+        1.936,
+        1.907,
+        3.216
+      ],
+      "base_polygons": 822
+    },
+    {
+      "name": "Prop_Hazard_02_Canon_Pirata_Cartagena",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Hazard_02_Canon_Pirata_Cartagena",
+      "category": "hazard_pillar",
+      "hazard_kind": "Pillars",
+      "biomes": "Beach,Cartagena",
+      "dimensions_blender_xyz_m": [
+        1.646,
+        2.542,
+        1.931
+      ],
+      "base_polygons": 2434
+    },
+    {
+      "name": "Prop_Hazard_03_Chiva_Barrera_Movil",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Hazard_03_Chiva_Barrera_Movil",
+      "category": "hazard_gate",
+      "hazard_kind": "Gate",
+      "biomes": "All",
+      "dimensions_blender_xyz_m": [
+        5.975,
+        1.195,
+        1.803
+      ],
+      "base_polygons": 1818
+    },
+    {
+      "name": "Prop_Hazard_04A_Molino_Tumbaga_Poste",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Hazard_04A_Molino_Tumbaga_Poste",
+      "category": "hazard_sweeper_post",
+      "hazard_kind": "SweeperPost",
+      "biomes": "All",
+      "dimensions_blender_xyz_m": [
+        1.543,
+        1.559,
+        3.154
+      ],
+      "base_polygons": 690
+    },
+    {
+      "name": "Prop_Hazard_04B_Molino_Tumbaga_Brazo",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Hazard_04B_Molino_Tumbaga_Brazo",
+      "category": "hazard_sweeper_arm",
+      "hazard_kind": "SweeperArm",
+      "biomes": "All",
+      "dimensions_blender_xyz_m": [
+        9.426,
+        1.339,
+        0.746
+      ],
+      "base_polygons": 712
+    },
+    {
+      "name": "Prop_Hazard_05_Cristal_Sal_Hielo",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Hazard_05_Cristal_Sal_Hielo",
+      "category": "hazard_pillar",
+      "hazard_kind": "Pillars",
+      "biomes": "Snow,Zipaquira,Macondo,NevadoRuiz",
+      "dimensions_blender_xyz_m": [
+        2.126,
+        1.986,
+        3.034
+      ],
+      "base_polygons": 260
+    },
+    {
+      "name": "Prop_Hazard_06_Geiser_Volcanico_Ruiz",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Hazard_06_Geiser_Volcanico_Ruiz",
+      "category": "hazard_pillar",
+      "hazard_kind": "Pillars",
+      "biomes": "Snow,Canyon,NevadoRuiz,Tatacoa",
+      "dimensions_blender_xyz_m": [
+        2.312,
+        2.312,
+        2.877
+      ],
+      "base_polygons": 680
+    },
+    {
+      "name": "Prop_Hazard_07_Coloso_Paramo_Arco",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Hazard_07_Coloso_Paramo_Arco",
+      "category": "hazard_arch_landmark",
+      "hazard_kind": "LandmarkArch",
+      "biomes": "Snow,ParamoSumapaz,Jungle",
+      "dimensions_blender_xyz_m": [
+        13.471,
+        2.889,
+        8.211
+      ],
+      "base_polygons": 1206
+    },
+    {
+      "name": "Prop_Aqua_01_Casa_Palafito_Cienaga",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Aqua_01_Casa_Palafito_Cienaga",
+      "category": "house",
+      "hazard_kind": "",
+      "biomes": "Aquatic,Beach,Jungle",
+      "dimensions_blender_xyz_m": [
+        4.865,
+        4.656,
+        5.217
+      ],
+      "base_polygons": 1776
+    },
+    {
+      "name": "Prop_Aqua_02_Chalupa_Lancha_Colombiana",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Aqua_02_Chalupa_Lancha_Colombiana",
+      "category": "vehicle_decor",
+      "hazard_kind": "",
+      "biomes": "Aquatic,Beach,Jungle",
+      "dimensions_blender_xyz_m": [
+        1.433,
+        5.083,
+        1.843
+      ],
+      "base_polygons": 910
+    },
+    {
+      "name": "Prop_Aqua_03_Muelle_Madera_Flotante",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Aqua_03_Muelle_Madera_Flotante",
+      "category": "architecture",
+      "hazard_kind": "",
+      "biomes": "Aquatic,Beach",
+      "dimensions_blender_xyz_m": [
+        4.19,
+        4.913,
+        1.645
+      ],
+      "base_polygons": 2198
+    },
+    {
+      "name": "Prop_Aqua_04_Roca_Macarenia_Cristales",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Aqua_04_Roca_Macarenia_Cristales",
+      "category": "flora_rock",
+      "hazard_kind": "",
+      "biomes": "Aquatic,Jungle",
+      "dimensions_blender_xyz_m": [
+        4.316,
+        3.862,
+        2.025
+      ],
+      "base_polygons": 3316
+    },
+    {
+      "name": "Prop_Aqua_05_Arco_Delfin_Rosado",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Aqua_05_Arco_Delfin_Rosado",
+      "category": "landmark_arch",
+      "hazard_kind": "Arch",
+      "biomes": "Aquatic",
+      "dimensions_blender_xyz_m": [
+        16.09,
+        3.733,
+        8.412
+      ],
+      "base_polygons": 2542
+    },
+    {
+      "name": "Prop_Aqua_06_Boya_Barril_Acuatico",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Aqua_06_Boya_Barril_Acuatico",
+      "category": "hazard",
+      "hazard_kind": "Pillars",
+      "biomes": "Aquatic,Beach",
+      "dimensions_blender_xyz_m": [
+        2.182,
+        2.182,
+        2.922
+      ],
+      "base_polygons": 1472
+    },
+    {
+      "name": "Prop_Aqua_07_Tronco_Caiman_Obstaculo",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Aqua_07_Tronco_Caiman_Obstaculo",
+      "category": "hazard",
+      "hazard_kind": "Pillars",
+      "biomes": "Aquatic,Jungle",
+      "dimensions_blender_xyz_m": [
+        1.89,
+        5.336,
+        1.1
+      ],
+      "base_polygons": 1792
+    },
+    {
+      "name": "Prop_Aqua_08_Manglar_Raices_Agua",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Aqua_08_Manglar_Raices_Agua",
+      "category": "tree",
+      "hazard_kind": "",
+      "biomes": "Aquatic,Beach,Jungle",
+      "dimensions_blender_xyz_m": [
+        5.924,
+        4.574,
+        6.103
+      ],
+      "base_polygons": 1564
+    },
+    {
+      "name": "Prop_Canyon_01_Observatorio_Tatacoa",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Canyon_01_Observatorio_Tatacoa",
+      "category": "landmark",
+      "hazard_kind": "",
+      "biomes": "Canyon",
+      "dimensions_blender_xyz_m": [
+        4.934,
+        4.768,
+        4.925
+      ],
+      "base_polygons": 1226
+    },
+    {
+      "name": "Prop_Canyon_02_Fosil_Costillas_Leyva",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Canyon_02_Fosil_Costillas_Leyva",
+      "category": "landmark",
+      "hazard_kind": "",
+      "biomes": "Canyon",
+      "dimensions_blender_xyz_m": [
+        4.814,
+        6.302,
+        2.867
+      ],
+      "base_polygons": 2076
+    },
+    {
+      "name": "Prop_Beach_01_Garita_Muralla_Cartagena",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Beach_01_Garita_Muralla_Cartagena",
+      "category": "architecture",
+      "hazard_kind": "",
+      "biomes": "Beach",
+      "dimensions_blender_xyz_m": [
+        4.886,
+        3.538,
+        6.28
+      ],
+      "base_polygons": 674
+    },
+    {
+      "name": "Prop_Beach_02_Faro_CaboDeLaVela",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Beach_02_Faro_CaboDeLaVela",
+      "category": "landmark",
+      "hazard_kind": "",
+      "biomes": "Beach,Canyon",
+      "dimensions_blender_xyz_m": [
+        3.841,
+        3.841,
+        8.944
+      ],
+      "base_polygons": 1150
+    },
+    {
+      "name": "Prop_City_01_Torre_Metrocable_Pilon",
+      "resources_path": "Vehicles/Colombia/Props/Prop_City_01_Torre_Metrocable_Pilon",
+      "category": "architecture",
+      "hazard_kind": "",
+      "biomes": "NeonCity,Jungle",
+      "dimensions_blender_xyz_m": [
+        5.496,
+        2.314,
+        8.213
+      ],
+      "base_polygons": 698
+    },
+    {
+      "name": "Prop_City_02_Cruz_Sal_Zipaquira",
+      "resources_path": "Vehicles/Colombia/Props/Prop_City_02_Cruz_Sal_Zipaquira",
+      "category": "landmark",
+      "hazard_kind": "",
+      "biomes": "NeonCity,Snow,Canyon",
+      "dimensions_blender_xyz_m": [
+        3.464,
+        3.417,
+        6.568
+      ],
+      "base_polygons": 302
+    },
+    {
+      "name": "Prop_Snow_01_Torre_Santuario_Lajas",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Snow_01_Torre_Santuario_Lajas",
+      "category": "landmark",
+      "hazard_kind": "",
+      "biomes": "Snow,Jungle",
+      "dimensions_blender_xyz_m": [
+        2.665,
+        2.665,
+        9.03
+      ],
+      "base_polygons": 1056
+    },
+    {
+      "name": "Prop_Snow_02_Roca_Nevada_Volcan",
+      "resources_path": "Vehicles/Colombia/Props/Prop_Snow_02_Roca_Nevada_Volcan",
+      "category": "rock",
+      "hazard_kind": "",
+      "biomes": "Snow",
+      "dimensions_blender_xyz_m": [
+        4.39,
+        3.434,
+        2.795
+      ],
+      "base_polygons": 355
+    }
+  ]
+}

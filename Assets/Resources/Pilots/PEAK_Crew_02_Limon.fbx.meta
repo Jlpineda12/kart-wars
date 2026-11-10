@@ -1,0 +1,694 @@
+fileFormatVersion: 2
+guid: a22381c1109394d42add7a67ad013c80
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Accent_01_Azulito
+    second: {fileID: 2100000, guid: 7aa411d5784ed4f1b992f1a8634b765f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Accent_02_Limon
+    second: {fileID: 2100000, guid: ffb497bfbc8ac4a29b0ac10b1456d96e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Accent_03_Mandarina
+    second: {fileID: 2100000, guid: 9f1cb67d8fb194249be6c091ba80e5fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Accent_04_Morita
+    second: {fileID: 2100000, guid: 70d3519a956fa4c0e8c9c06b5be9380a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Accent_05_Dorado
+    second: {fileID: 2100000, guid: f7b7a739b078046b79ad5a753715b1ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Accent_06_Coral
+    second: {fileID: 2100000, guid: 4b0817a412f554c7180b2fde09a04a91, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Accent_07_Menta
+    second: {fileID: 2100000, guid: 493face78672f408ba3dae0615485329, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Accent_08_Rosa
+    second: {fileID: 2100000, guid: 4b656606d07bf47fe9e2383da18435f1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Accent_09_Nieve
+    second: {fileID: 2100000, guid: ae18cfa64866947118e5ba7ec4330b58, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Accent_10_Cacao
+    second: {fileID: 2100000, guid: bbc058e9f321143a8b8beed0f20002a8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Cap_01_Azulito
+    second: {fileID: 2100000, guid: 05a4357903f2d4077bc3be5dbb6334d8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Cap_02_Limon
+    second: {fileID: 2100000, guid: d00c0c2df94d742cf8bdb6adda60df7c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Cap_03_Mandarina
+    second: {fileID: 2100000, guid: fba5c3126d2c64f7aaa77d57af5a243d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Cap_04_Morita
+    second: {fileID: 2100000, guid: b8f87f459719f42d4912c3b6730a7c24, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_CheckerWhite
+    second: {fileID: 2100000, guid: ae60310d538b74f919d083ac1daaeb6e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_CrewPants
+    second: {fileID: 2100000, guid: 637e7ac1b58ec4967affa051e8ed9676, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_CrewTop
+    second: {fileID: 2100000, guid: 079c3b27c1dc944c988312edf79f2043, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Dark_01_Azulito
+    second: {fileID: 2100000, guid: 8bc884e231d4442a1a36ebb41636ddac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Dark_02_Limon
+    second: {fileID: 2100000, guid: a090ba9547c664847ae47615394b8cf2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Dark_03_Mandarina
+    second: {fileID: 2100000, guid: 03d25b5b4e0604b2b8191e31681f3eba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Dark_04_Morita
+    second: {fileID: 2100000, guid: b31f8490930154f01934ebd3d797c4ea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Dark_05_Dorado
+    second: {fileID: 2100000, guid: a2c5a055abae748989d7db7dcdd3b17d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Dark_06_Coral
+    second: {fileID: 2100000, guid: 8dd75b3bcab0d41da8aaa905cc0d9dc5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Dark_07_Menta
+    second: {fileID: 2100000, guid: 180b3f38a117d4eca9e89b1dab5ce4be, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Dark_08_Rosa
+    second: {fileID: 2100000, guid: bcc53c1a3cf21469fa32bf60bf823a8d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Dark_09_Nieve
+    second: {fileID: 2100000, guid: d2821b7a67c0249bfa6b53921975e553, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Dark_10_Cacao
+    second: {fileID: 2100000, guid: b5a769991f6f943de98a4a190ea102f3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_FlagCO
+    second: {fileID: 2100000, guid: 9e030482f8b124fea837c94b7948b9d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Headset
+    second: {fileID: 2100000, guid: 1e98ad4949edd449faa9b8c630232865, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_HiVis
+    second: {fileID: 2100000, guid: 7f9a97bf64d7b4b8cbbb9ffbe3b8c151, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Ink
+    second: {fileID: 2100000, guid: 1a9f7fd92ccf64d76b8bf5968a04fffb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Patch_01_Azulito
+    second: {fileID: 2100000, guid: 9dc1b540e879e4a5ca6d1dd0cc7561c9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Patch_02_Limon
+    second: {fileID: 2100000, guid: 54f1ed26350f846f1a392f0e11aa5fc3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Patch_03_Mandarina
+    second: {fileID: 2100000, guid: eae3364b96e8649df9885c166c0587c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Patch_04_Morita
+    second: {fileID: 2100000, guid: 310290d723bcc4723a788e1fa1b3ce40, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Patch_05_Dorado
+    second: {fileID: 2100000, guid: 0753966ba9cfe4a45bfc304d0ab319c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Patch_06_Coral
+    second: {fileID: 2100000, guid: 989bdceb60219450b82752a6c1644570, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Patch_07_Menta
+    second: {fileID: 2100000, guid: a75e5bc615a2e44b48bf9a70f490e97e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Patch_08_Rosa
+    second: {fileID: 2100000, guid: 47b0c37ee99b141fa9056b0dca52509d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Patch_09_Nieve
+    second: {fileID: 2100000, guid: f1c567092671a403b80e51ebec7726db, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Patch_10_Cacao
+    second: {fileID: 2100000, guid: aec751c98b8054e928aa80d674535619, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Prop_Acordeon
+    second: {fileID: 2100000, guid: 48888090a8a3845658b6c0c873962dc0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Prop_Aviator
+    second: {fileID: 2100000, guid: 5292e71e677044ba09cf4e0ab7662a6f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Prop_Canasto
+    second: {fileID: 2100000, guid: e7598999d4e8d4b13b9e789e729d9491, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Prop_Eyepatch
+    second: {fileID: 2100000, guid: 9eb311a2bafb84d0a8ee28a2b583fe2f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Prop_Garland
+    second: {fileID: 2100000, guid: 787ebee75bd194647aaf8a8f8c2d62d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Prop_Glasses
+    second: {fileID: 2100000, guid: 35055c82213754d7ea9e712cd777d818, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Prop_Helmet
+    second: {fileID: 2100000, guid: 304b25f544af845469c2e83a6884133e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Prop_MochilaBingBong
+    second: {fileID: 2100000, guid: e93b87743c75043938ca8651e1566e04, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Prop_MochilaCuerda
+    second: {fileID: 2100000, guid: 23ff8fa3eef5546c89b7369bb21456d8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Prop_NitroTanks
+    second: {fileID: 2100000, guid: c7c70e1547404442e9b717d8d4d6ff63, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Prop_Propeller
+    second: {fileID: 2100000, guid: eeb35af22cff742179d28d358216262f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Prop_Shades
+    second: {fileID: 2100000, guid: 1b8b31c8146ab4c6da683161eb99aca8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Prop_Vueltiao
+    second: {fileID: 2100000, guid: bd4394b2d75df4f96b534cace7e91682, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Skin_01_Azulito
+    second: {fileID: 2100000, guid: 0c15db376d15a4d158766501a30bed47, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Skin_02_Limon
+    second: {fileID: 2100000, guid: 3d3599d8a75cd4e32a85bfca9a4d1493, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Skin_03_Mandarina
+    second: {fileID: 2100000, guid: 6261994907b1a49c39c878892de5251d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Skin_04_Morita
+    second: {fileID: 2100000, guid: 21c9f7596ad06425782b35c61ffda4d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Skin_05_Dorado
+    second: {fileID: 2100000, guid: 670413e9a00224c9fb40465b23259317, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Skin_06_Coral
+    second: {fileID: 2100000, guid: 9fa8f834f1ea64c1c8a5db9c23a7d5a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Skin_07_Menta
+    second: {fileID: 2100000, guid: 609a3b8cf6d0f427d96c5d2691f65fe6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Skin_08_Rosa
+    second: {fileID: 2100000, guid: 8e710b336857548dda740c0a6ba60d4e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Skin_09_Nieve
+    second: {fileID: 2100000, guid: aec226d1124094fcd8022ab21a2ce6c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Skin_10_Cacao
+    second: {fileID: 2100000, guid: 388028d3557dc48ae95f7c3bb7cd773e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Suit_01_Azulito
+    second: {fileID: 2100000, guid: 1ef48ef7883e04571a1a8becf8fa1ddd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Suit_02_Limon
+    second: {fileID: 2100000, guid: 7a019fb9209fd45158c830dfec418abd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Suit_03_Mandarina
+    second: {fileID: 2100000, guid: f15043da112eb44b5afe053a3335809b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Suit_04_Morita
+    second: {fileID: 2100000, guid: 80a2c42cb592643c39ce746dd10b15da, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Suit_05_Dorado
+    second: {fileID: 2100000, guid: 0008c537774ca47db91467b0c280a627, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Suit_06_Coral
+    second: {fileID: 2100000, guid: d8c8437326e524d3e99184f4030b60a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Suit_07_Menta
+    second: {fileID: 2100000, guid: 51d51ae6cede140a385f4ca10b7b5e5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Suit_08_Rosa
+    second: {fileID: 2100000, guid: a734c3f9f08c14f6bb4b807da2afc509, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Suit_09_Nieve
+    second: {fileID: 2100000, guid: 0c0cb814e443e4db6b5f627d753adf56, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_Suit_10_Cacao
+    second: {fileID: 2100000, guid: 23b7bb249804e4f97a93b089ccbe9062, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PEAK_ToolBelt
+    second: {fileID: 2100000, guid: 5b8a10686ebad433b9f7bf910da43ac3, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Cheer
+      takeName: Rig_PEAK_02_Limon|Cheer
+      internalID: -6194636755784473008
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 2
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: CrewJack
+      takeName: Rig_PEAK_02_Limon|CrewJack
+      internalID: 1384017458967464907
+      firstFrame: 0
+      lastFrame: 20
+      wrapMode: 2
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: CrewReady
+      takeName: Rig_PEAK_02_Limon|CrewReady
+      internalID: -8435595435647704582
+      firstFrame: 0
+      lastFrame: 30
+      wrapMode: 2
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: CrewWork
+      takeName: Rig_PEAK_02_Limon|CrewWork
+      internalID: -6904887122188508743
+      firstFrame: 0
+      lastFrame: 24.000002
+      wrapMode: 2
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Drive
+      takeName: Rig_PEAK_02_Limon|Drive
+      internalID: -4968006687784757881
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 2
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Idle
+      takeName: Rig_PEAK_02_Limon|Idle
+      internalID: -5315441063731828761
+      firstFrame: 0
+      lastFrame: 60
+      wrapMode: 2
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Wave
+      takeName: Rig_PEAK_02_Limon|Wave
+      internalID: -9140118908376822325
+      firstFrame: 0
+      lastFrame: 48.000004
+      wrapMode: 8
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 0
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 1
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
