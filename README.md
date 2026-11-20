@@ -17,11 +17,15 @@
 ![Split Screen](https://img.shields.io/badge/Local-2--4P%20Split--Screen-2EE59D?style=flat-square)
 ![Release](https://img.shields.io/badge/Release-v1.0.0%20Playable-FFC726?style=flat-square)
 
+<br/>
+
+<img src="docs/svg/telemetry-hud.svg" alt="Kart Wars — Telemetría F1 en Vivo, Semáforo de Salida, Neumáticos Pirelli y Medidor FLOW" width="100%">
+
 </div>
 
----
+<br/>
 
-## 📸 Así se ve en vivo
+<img src="docs/svg/h-preview.svg" alt="Capturas en Vivo" width="100%">
 
 | Menú Principal · Taller Racing Colombia 3D | Garaje Modular · 15 Vehículos y 10 Pilotos PEAK |
 | :---: | :---: |
@@ -31,9 +35,9 @@
 | **Flota de Karts y Motos de Colombia (Blender 5.2)** | **Kits Procedurales de Biomas Colombianos (80 Props c/u)** |
 | <img src="docs/screenshots/karts_colombia.png" alt="Karts y motos culturales de Colombia" width="480"> | <img src="docs/screenshots/biomes.png" alt="Kit 3D de Guatapé y El Peñol" width="480"> |
 
----
+<br/>
 
-## 🚀 Descarga y Ejecución Directa (Builds Listos para Jugar)
+<img src="docs/svg/h-downloads.svg" alt="Descarga y Ejecución Directa" width="100%">
 
 No necesitas instalar Unity ni Blender para jugar. Descarga el ejecutable correspondiente a tu sistema operativo desde la sección de [**Releases (`v1.0.0`)**](https://github.com/Jlpineda12/kart-wars/releases/tag/v1.0.0):
 
@@ -43,11 +47,14 @@ No necesitas instalar Unity ni Blender para jugar. Descarga el ejecutable corres
 | 🍎 **macOS (Apple Silicon / Intel)** | [**`KartWars-Mac.zip`**](https://github.com/Jlpineda12/kart-wars/releases/download/v1.0.0/KartWars-Mac.zip) | 1. Descomprime el `.zip`.<br>2. La primera vez, haz **clic derecho sobre `KartWars.app` → Abrir → Abrir** (o autorízalo en *Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente*). |
 | 📖 **Guía Completa** | [**`COMO_JUGAR.txt`**](https://github.com/Jlpineda12/kart-wars/releases/download/v1.0.0/COMO_JUGAR.txt) | Manual detallado con tablas de desgaste de neumáticos, secretos de los 10 mapas, controles y reglas del modo Constructores. |
 
----
+<br/>
 
-## ✨ Pilares del Juego
+<img src="docs/svg/h-circuits.svg" alt="Los 10 Circuitos de Colombia" width="100%">
 
-### 1. 🗺️ Los 10 Circuitos de Colombia (2.8 km · 4 Actos Orgánicos)
+<div align="center">
+  <img src="docs/svg/circuit-radar.svg" alt="Telemetría GPS de 4 Actos, Saltarinas, Tramo Subacuático y Salto Turbo de 85m" width="100%">
+</div>
+
 Cada circuito fue generado proceduralmente con kits de **80 props cel-shaded por bioma** en Blender 5.2 y ensamblado en tiempo real en Unity 6. Siguiendo la filosofía *"El Mundo ES la Pista"*, cada vuelta atraviesa **4 actos con superficies distintas**, **tramos subacuáticos**, **saltarinas elásticas**, **un salto gigante con triple franja de turbo (85 m de vuelo)** y **peligros animados propios**:
 
 | Código | Circuito | Tramos Destacados & Inmersión | Peligros del Mapa ("Enemigos") |
@@ -63,9 +70,10 @@ Cada circuito fue generado proceduralmente con kits de **80 props cel-shaded por
 | **M09** | **Catedral de Sal de Zipaquirá** | 3 túneles subterráneos de halita · Nave central iluminada en neón · Esmeraldas | Tren minero subterráneo y prensas de sal |
 | **M10** | **Cabo de la Vela (La Guajira)** | Rancherías wayúu · Salar costero · *Mar de La Guajira* sumergido · Salto del Pilón | Tren carbonero del Cerrejón y rodamundos |
 
----
+<br/>
 
-### 2. 🛞 Estrategia F1 ("Tú eres el Ingeniero")
+<img src="docs/svg/h-strategy.svg" alt="Estrategia F1 y Pits" width="100%">
+
 * **Compuestos Pirelli (`Soft`, `Medium`, `Hard`)**: Ningún juego de neumáticos dura toda la carrera al 100%. La vida útil se escala proporcionalmente a la distancia de carrera (3 a 30 vueltas):
   * 🔴 **Soft (`S`)**: `+5%` velocidad punta y calentamiento rápido (~5 s), pero requiere 2–3 paradas.
   * 🟡 **Medium (`M`)**: Equilibrio entre ritmo (`+1.5%`) y duración (~1–2 paradas).
@@ -75,9 +83,14 @@ Cada circuito fue generado proceduralmente con kits de **80 props cel-shaded por
 * **Virtual Safety Car (VSC) & Botiquines**: Accidentes múltiples activan bandera amarilla (`58 km/h` máx. en pista frente a `70 km/h` en el pit lane), abriendo ventanas estratégicas para hacer *undercut*.
 * **Clasificación (Qualy) & Radio con Voz**: Sesión previa a una vuelta lanzada en solitario para definir la parrilla de salida y comunicación por voz en vivo (*Push-to-Talk* con filtro de radio F1 a 16 kHz) con tu compañero.
 
----
+<br/>
 
-### 3. 🤝 Modo Constructores (Escuderías 2v2v2v2v2)
+<img src="docs/svg/h-constructors.svg" alt="Modo Constructores 2v2v2v2v2" width="100%">
+
+<div align="center">
+  <img src="docs/svg/constructors-duel.svg" alt="Sinergia entre Lead Driver y Wingman en Modo Constructores" width="100%">
+</div>
+
 * **Sorteo de Roles (`Lead Driver Draw`)**: Antes de cada carrera una ruleta define al azar quién es el **Piloto Principal (`L`)** (no recoge cajas de ítems, pero gana `FLOW ×1.3`) y quién es el **Escudero / Wingman (`W`)** (recibe ítems tácticos/defensivos y su escudo protege a ambos).
 * **Regla de Persecución por Equipos**: La escudería clasifica con el tiempo de su **SEGUNDO coche**. Escaparse solo no basta:
   * **TOGETHER (`+6 pts`)**: Ambos compañeros cruzan la meta con menos de `3 s` de diferencia.
@@ -85,9 +98,10 @@ Cada circuito fue generado proceduralmente con kits de **80 props cel-shaded por
   * **CONVOY, BODYGUARD & PAYBACK**: Rodar a menos de `30 m` carga `FLOW` mutuo; el escudero intercepta proyectiles teledirigidos dirigidos a su líder y recibe un caparazón rojo garantizado si golpean al principal.
   * **Revivir Compañero (`SOS`)**: Si tu compañero queda al `0%` de neumáticos (rodando a `20 km/h`), acércate a menos de `8 m` durante `1 s` para recargarle un `15%` de vida y llevarlo a boxes.
 
----
+<br/>
 
-### 4. 💥 Combate Arcade, Drift de 3 Niveles y Apuntado Manual
+<img src="docs/svg/h-combat.svg" alt="Combate Arcade y Drift de 3 Niveles" width="100%">
+
 * **Derrape Deslizante & Cadena de Turbos**: Salto con `RB / R1 / Espacio` y carga de turbo **Azul (0.7 s) → Naranja (1.4 s) → Morado (2.1 s)**. Si encadenas un turbo morado con un acelerador de suelo o un truco aéreo mantienes el nivel morado (*Turbo Chain*).
 * **Apuntado Táctico (`Hold to Aim`)**: Toca el botón de ítem para disparo rápido o **mantenlo pulsado** para desplegar líneas de puntería en tiempo real:
   * **Caparazón Verde**: Trayectoria punteada con predicción de hasta 4 rebotes en muros.
@@ -95,9 +109,9 @@ Cada circuito fue generado proceduralmente con kits de **80 props cel-shaded por
   * **Bomba y Plátano**: Arco parabólico regulable en distancia (`10–52 m`) con anillo de radio de explosión.
   * **Dron EMP (Blue Shell), Bala, Rayo, Estrella y Mancha de Aceite**: Arsenal completo con probabilidades ponderadas por posición y frenesí en la última vuelta.
 
----
+<br/>
 
-## 🎮 Controles Universales (Mando PS5 / Xbox / Switch Pro y Teclado)
+<img src="docs/svg/h-controls.svg" alt="Mapa de Controles Universales" width="100%">
 
 El juego detecta automáticamente cualquier mando conectado (incluyendo iconos dinámicos en el HUD) y permite jugar hasta **4 jugadores en pantalla dividida** o **10 jugadores Online (vía código de Unity Relay) / LAN (misma Wi-Fi)**:
 
@@ -113,9 +127,9 @@ El juego detecta automáticamente cualquier mando conectado (incluyendo iconos d
 | **Mensajes Rápidos de Radio** | `Stick Derecho` (4 direcciones) | `1` · `2` · `3` · `4` | `7` · `8` · `9` · `0` |
 | **Rescate de Dron / Pausa** | `View / Share` · `Menu / Options` | `R` · `Esc` | `Backspace` · `Esc` |
 
----
+<br/>
 
-## 🗂️ Arquitectura del Proyecto
+<img src="docs/svg/h-architecture.svg" alt="Arquitectura y Código Fuente" width="100%">
 
 ```text
 Kart Wars/
@@ -138,14 +152,12 @@ Kart Wars/
 │   └── Shaders/                   # KW_StylizedWater, KW_StylizedLava, KW_BiomeTerrain, KW_Waterfall, KW_UnderwaterFX
 ├── Blender/                       # Scripts Python y archivos .blend de generación procedural 3D y texturas 2K
 ├── ConceptArt_ColombianMaps/      # Arte conceptual y blueprints de referencia visual
-├── docs/                          # Portal web interactivo (GitHub Pages), banner y capturas en vivo
+├── docs/                          # Portal web interactivo (GitHub Pages), banner, SVGs animados y capturas
 ├── Circuitos.md                   # Especificación de diseño de niveles multi-superficie
 └── CLAUDE.md                      # Documentación técnica maestra de arquitectura y sistemas
 ```
 
----
-
-## 🛠️ Abrir y Compilar desde el Código Fuente
+### Abrir y Compilar desde el Código Fuente
 
 1. Instala **Unity 6 (`6000.6.7f1` o superior)** con los módulos de construcción para Windows/macOS y Universal Render Pipeline (URP).
 2. Clona este repositorio:
@@ -155,9 +167,13 @@ Kart Wars/
    ```
 3. Abre la escena principal en `Assets/CartoonTracksPack1/Track1/Demo Scenes/complete_track_demo.unity` y pulsa **Play**, o genera los ejecutables para Windows y macOS desde el menú superior del Editor: **`Kart Wars → Build for friends`**.
 
----
+<br/>
 
 <div align="center">
+
+<img src="docs/svg/footer-copa.svg" alt="Kart Wars · Copa Colombia Footer" width="100%">
+
+<br/>
 
 Hecho con 💛💙❤️ por **José Luis Pineda** ([@Jlpineda12](https://github.com/Jlpineda12))
 
