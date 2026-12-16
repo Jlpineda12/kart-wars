@@ -12,7 +12,7 @@ public static class AutoConfigureUnityMCP
         EditorApplication.delayCall += ConfigureBridgeAndTools;
     }
 
-    [MenuItem("Tools/Kart Wars/Activar y Reconectar Unity MCP (Claude)")]
+    [MenuItem("Tools/Kart Wars/Activar y Reconectar Unity MCP")]
     public static void ConfigureBridgeAndTools()
     {
         try

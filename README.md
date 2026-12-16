@@ -153,8 +153,7 @@ Kart Wars/
 ├── Blender/                       # Scripts Python y archivos .blend de generación procedural 3D y texturas 2K
 ├── ConceptArt_ColombianMaps/      # Arte conceptual y blueprints de referencia visual
 ├── docs/                          # Portal web interactivo (GitHub Pages), banner, SVGs animados y capturas
-├── Circuitos.md                   # Especificación de diseño de niveles multi-superficie
-└── CLAUDE.md                      # Documentación técnica maestra de arquitectura y sistemas
+└── Circuitos.md                   # Especificación de diseño de niveles multi-superficie
 ```
 
 ### Abrir y Compilar desde el Código Fuente
